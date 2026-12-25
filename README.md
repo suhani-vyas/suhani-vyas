@@ -19,24 +19,13 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · PHP · Java · JavaScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer ·Java · JavaScript</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>318 contributions · 74 active days</p></td>
 </tr>
 </table>
 
 <p><sub>Software Developer in Progress</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>11</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>318</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
 
 <h2>Selected work</h2>
 
