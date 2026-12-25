@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <table width="100%">
 <tr>
@@ -41,75 +41,59 @@
 </tr>
 </table>
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=suhani-vyas"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Suhani Vyas GitHub proof metrics" />
-</picture></a>
-</p>
-
 <h2>Selected work</h2>
 
 <table width="100%">
 <tr>
 <td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&repos=suhani-vyas%2FExpenseTracker%2Csuhani-vyas%2FST1-practical%2Csuhani-vyas%2FWeb-Designing-Project%2Csuhani-vyas%2FFSD29&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&repos=suhani-vyas%2FExpenseTracker%2Csuhani-vyas%2FST1-practical%2Csuhani-vyas%2FWeb-Designing-Project%2Csuhani-vyas%2FFSD29&v=recruiter-projects-1&mode=dark" width="100%" alt="Suhani Vyas selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
 <h3><a href="https://github.com/suhani-vyas/ExpenseTracker">ExpenseTracker</a></h3>
-<p>A selected public project.</p>
-<p><sub>Java · ⭐ 0 · 🍴 0</sub></p>
+<p>A console-based expense tracking application built using Java.</p>
+<p><sub>Java · OOP · ArrayList · HashMap</sub></p>
 <p><a href="https://github.com/suhani-vyas/ExpenseTracker">Read the repository →</a></p>
 </td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/suhani-vyas/ST1-practical">ST1-practical</a></h3>
+<p>Academic practical work.</p>
+<p><sub>Open source · ⭐ 0</sub></p>
+</td>
 </tr>
-</table>
-
-<table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/suhani-vyas/ST1-practical">ST1-practical</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/suhani-vyas/Web-Designing-Project">Web-Designing-Project</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/suhani-vyas/FSD29">FSD29</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/suhani-vyas/Web-Designing-Project">Web-Designing-Project</a></h3>
+<p>Web designing project.</p>
+<p><sub>Open source · ⭐ 0</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/suhani-vyas/FSD29">FSD29</a></h3>
+<p>Frontend development practice and projects.</p>
+<p><sub>JavaScript · ⭐ 0</sub></p>
+</td>
 </tr>
 </table>
 
 <h2>Technical toolkit</h2>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Suhani Vyas technology stack" />
-</picture>
-</p>
-
 <table width="100%">
 <tr>
-<td width="20%" align="center"><strong>PHP</strong><br /><sub>82% of public code</sub></td>
-<td width="20%" align="center"><strong>Java</strong><br /><sub>8% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>5% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>5% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>PHP</strong></td>
+<td width="20%" align="center"><strong>Java</strong></td>
+<td width="20%" align="center"><strong>JavaScript</strong></td>
+<td width="20%" align="center"><strong>CSS</strong></td>
+<td width="20%" align="center"><strong>HTML</strong></td>
 </tr>
 </table>
 
 <h2>Consistency signal</h2>
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Suhani Vyas contribution activity" />
-</picture>
-</p>
+<p>Building skills through consistent practice, academic projects, and independent development.</p>
 
 <hr />
 
 <table width="100%">
 <tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="62%" valign="middle"><h2>Let's talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
 <td width="38%" valign="middle" align="right"><a href="https://github.com/suhani-vyas">GitHub</a></td>
 </tr>
 </table>
 
-<p align="center"><sub>Suhani Vyas · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=suhani-vyas">GitSkins</a></sub></p>
+<p align="center"><sub>Suhani Vyas · GitHub Profile</sub></p>
