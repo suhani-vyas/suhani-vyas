@@ -11,9 +11,6 @@
 <p><sub>Based in Ghaziabad · Building at ABES Engineering College</sub></p>
 <p><a href="https://github.com/suhani-vyas">GitHub</a></p>
 </td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/227344055?u=775d95d7665badcc6880eb483476117c2cefefec&amp;v=4" width="180" alt="Suhani Vyas GitHub avatar" />
-</td>
 </tr>
 </table>
 </div>
