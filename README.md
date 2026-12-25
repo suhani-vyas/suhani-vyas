@@ -1,115 +1,123 @@
-<div align="center">
+# `suhani-vyas` — developer.exe
 
-<table width="100%">
-<tr>
-<td width="64%" valign="middle">
-<p><sub>RECRUITER SIGNAL BRIEF · suhani-vyas</sub></p>
-<h1>Suhani Vyas</h1>
-<h2>Frontend or full-stack engineer</h2>
-<p>Software Developer in Progress</p>
-<p><strong>● Building and sharing work in public</strong></p>
-<p><sub>Based in Ghaziabad · Building at ABES Engineering College</sub></p>
-<p><a href="https://github.com/suhani-vyas">GitHub</a></p>
-</td>
-<td width="36%" valign="middle" align="center">
-<img src="https://avatars.githubusercontent.com/u/227344055?u=775d95d7665badcc6880eb483476117c2cefefec&amp;v=4" width="180" alt="Suhani Vyas GitHub avatar" />
-</td>
-</tr>
-</table>
-</div>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=venom&color=0:020617,50:075985,100:06B6D4&height=180&section=header&text=SUHANI%20VYAS&fontSize=48&fontColor=E0F2FE&animation=fadeIn&fontAlignY=45&desc=BUILDING%20%7C%20DEBUGGING%20%7C%20REPEATING&descAlignY=65&descSize=15](https://capsule-render.vercel.app/api?type=venom\&color=0:020617,50:075985,100:06B6D4\&height=180\&section=header\&text=SUHANI%20VYAS\&fontSize=48\&fontColor=E0F2FE\&animation=fadeIn\&fontAlignY=45\&desc=BUILDING%20%7C%20DEBUGGING%20%7C%20REPEATING\&descAlignY=65\&descSize=15)" width="100%" />
+\</p>
 
-<h2>What teams can evaluate quickly</h2>
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=2500&pause=900&color=22D3EE&center=true&vCenter=true&width=600&lines=Computer+Science+Engineering+Student;Java+%7C+DSA+%7C+Frontend+Development;Learning+to+build+cool+things+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&size=19\&duration=2500\&pause=900\&color=22D3EE\&center=true\&vCenter=true\&width=600\&lines=Computer+Science+Engineering+Student;Java+%7C+DSA+%7C+Frontend+Development;Learning+to+build+cool+things+%E2%9C%A8)" />
+\</p>
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · PHP · Java · JavaScript</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>11 repositories · 0 stars</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>318 contributions · 74 active days</p></td>
-</tr>
-</table>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=suhani-vyas&label=PROFILE+VIEWS&color=0891B2&style=for-the-badge](https://komarev.com/ghpvc/?username=suhani-vyas\&label=PROFILE+VIEWS\&color=0891B2\&style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/github/followers/suhani-vyas?label=FOLLOWERS&style=for-the-badge&color=1D4ED8](https://img.shields.io/github/followers/suhani-vyas?label=FOLLOWERS\&style=for-the-badge\&color=1D4ED8)" />
+\</p>
 
-<p><sub>Software Developer in Progress</sub></p>
+---
 
-<h2>Proof at a glance</h2>
+## `01 / ABOUT_ME`
 
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>11</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>318</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
+```yaml
+name: Suhani Vyas
+role: Computer Science Engineering Student
+college: ABES Engineering College
+location: Ghaziabad, India
 
-<p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=suhani-vyas"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&v=recruiter-stats-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stats?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Suhani Vyas GitHub proof metrics" />
-</picture></a>
-</p>
+currently_learning:
+  - Java
+  - Data Structures & Algorithms
+  - JavaScript
+  - React
+  - Backend Development
 
-<h2>Selected work</h2>
+interests:
+  - Software Development
+  - Problem Solving
+  - Building Projects
+```
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&repos=suhani-vyas%2FExpenseTracker%2Csuhani-vyas%2FST1-practical%2Csuhani-vyas%2FWeb-Designing-Project%2Csuhani-vyas%2FFSD29&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&repos=suhani-vyas%2FExpenseTracker%2Csuhani-vyas%2FST1-practical%2Csuhani-vyas%2FWeb-Designing-Project%2Csuhani-vyas%2FFSD29&v=recruiter-projects-1&mode=dark" width="100%" alt="Suhani Vyas selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/suhani-vyas/ExpenseTracker">ExpenseTracker</a></h3>
-<p>A selected public project.</p>
-<p><sub>Java · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/suhani-vyas/ExpenseTracker">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+## `02 / PROJECTS.LIST`
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/suhani-vyas/ST1-practical">ST1-practical</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/suhani-vyas/Web-Designing-Project">Web-Designing-Project</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/suhani-vyas/FSD29">FSD29</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
-</tr>
-</table>
+\<p align="center">
+&#x20; \<a href="[https://github.com/suhani-vyas/ExpenseTracker](https://github.com/suhani-vyas/ExpenseTracker)">
+&#x20;   \<img src="[https://github-stats-extended.vercel.app/api/pin/?username=suhani-vyas&repo=ExpenseTracker&theme=dark&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=38BDF8&border_color=164E63](https://github-stats-extended.vercel.app/api/pin/?username=suhani-vyas\&repo=ExpenseTracker\&theme=dark\&bg_color=0D1117\&title_color=22D3EE\&text_color=C9D1D9\&icon_color=38BDF8\&border_color=164E63)" width="48%" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/suhani-vyas/FSD29](https://github.com/suhani-vyas/FSD29)">
+&#x20;   \<img src="[https://github-stats-extended.vercel.app/api/pin/?username=suhani-vyas&repo=FSD29&theme=dark&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=38BDF8&border_color=164E63](https://github-stats-extended.vercel.app/api/pin/?username=suhani-vyas\&repo=FSD29\&theme=dark\&bg_color=0D1117\&title_color=22D3EE\&text_color=C9D1D9\&icon_color=38BDF8\&border_color=164E63)" width="48%" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/suhani-vyas/Personal-Portfolio](https://github.com/suhani-vyas/Personal-Portfolio)">
+&#x20;   \<img src="[https://github-stats-extended.vercel.app/api/pin/?username=suhani-vyas&repo=Personal-Portfolio&theme=dark&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=38BDF8&border_color=164E63](https://github-stats-extended.vercel.app/api/pin/?username=suhani-vyas\&repo=Personal-Portfolio\&theme=dark\&bg_color=0D1117\&title_color=22D3EE\&text_color=C9D1D9\&icon_color=38BDF8\&border_color=164E63)" width="48%" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/suhani-vyas/Web-Designing-Project](https://github.com/suhani-vyas/Web-Designing-Project)">
+&#x20;   \<img src="[https://github-stats-extended.vercel.app/api/pin/?username=suhani-vyas&repo=Web-Designing-Project&theme=dark&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=38BDF8&border_color=164E63](https://github-stats-extended.vercel.app/api/pin/?username=suhani-vyas\&repo=Web-Designing-Project\&theme=dark\&bg_color=0D1117\&title_color=22D3EE\&text_color=C9D1D9\&icon_color=38BDF8\&border_color=164E63)" width="48%" />
+&#x20; \</a>
+\</p>
 
-<h2>Technical toolkit</h2>
+## `03 / PROFILE.SIGNAL`
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Suhani Vyas technology stack" />
-</picture>
-</p>
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-stats-extended.vercel.app/api?username=suhani-vyas&show_icons=true&theme=dark&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&icon_color=38BDF8&border_color=164E63&include_all_commits=true](https://github-stats-extended.vercel.app/api?username=suhani-vyas\&show_icons=true\&theme=dark\&bg_color=0D1117\&title_color=22D3EE\&text_color=C9D1D9\&icon_color=38BDF8\&border_color=164E63\&include_all_commits=true)" />
+&#x20; \<img width="49%" src="[https://github-stats-extended.vercel.app/api/top-langs/?username=suhani-vyas&layout=compact&theme=dark&bg_color=0D1117&title_color=22D3EE&text_color=C9D1D9&border_color=164E63&langs_count=8](https://github-stats-extended.vercel.app/api/top-langs/?username=suhani-vyas\&layout=compact\&theme=dark\&bg_color=0D1117\&title_color=22D3EE\&text_color=C9D1D9\&border_color=164E63\&langs_count=8)" />
+\</p>
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>PHP</strong><br /><sub>82% of public code</sub></td>
-<td width="20%" align="center"><strong>Java</strong><br /><sub>8% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>5% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>5% of public code</sub></td>
-<td width="20%" align="center"><strong>HTML</strong><br /><sub>1% of public code</sub></td>
-</tr>
-</table>
+\<p align="center">
+&#x20; \<img width="70%" src="[https://streak-stats.demolab.com?user=suhani-vyas&theme=dark&background=0D1117&ring=22D3EE&fire=38BDF8&currStreakLabel=22D3EE&sideLabels=C9D1D9&dates=64748B&hide_border=true](https://streak-stats.demolab.com?user=suhani-vyas\&theme=dark\&background=0D1117\&ring=22D3EE\&fire=38BDF8\&currStreakLabel=22D3EE\&sideLabels=C9D1D9\&dates=64748B\&hide_border=true)" />
+\</p>
 
-<h2>Consistency signal</h2>
+## `04 / CONTRIBUTION.LOG`
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=suhani-vyas&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F227344055%3Fu%3D775d95d7665badcc6880eb483476117c2cefefec%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Suhani Vyas contribution activity" />
-</picture>
-</p>
+\<p align="center">
+&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=suhani-vyas&bg_color=0D1117&color=C9D1D9&line=0891B2&point=22D3EE&area=true&area_color=164E63&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY](https://github-readme-activity-graph.vercel.app/graph?username=suhani-vyas\&bg_color=0D1117\&color=C9D1D9\&line=0891B2\&point=22D3EE\&area=true\&area_color=164E63\&hide_border=true\&custom_title=CONTRIBUTION%20ACTIVITY)" width="100%" />
+\</p>
 
-<hr />
+## `05 / TECH_STACK`
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/suhani-vyas">GitHub</a></td>
-</tr>
-</table>
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,html,css,js,react,mysql,cpp,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=java,html,css,js,react,mysql,cpp,git,github,vscode\&theme=dark)" />
+\</p>
 
-<p align="center"><sub>Suhani Vyas · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=suhani-vyas">GitSkins</a></sub></p> i wanna remove the image from the readme the whole image section
+## `06 / CURRENTLY_RUNNING`
+
+```bash
+$ whoami
+Computer Science Engineering student
+
+$ learning
+Java | DSA | JavaScript | React
+
+$ working_on
+Projects + Problem Solving
+
+$ mission
+Become better at building real-world software.
+
+$ status
+ONLINE ●
+```
+
+## `07 / EXTRA_FILES`
+
+\<details>
+\<summary>./random_facts.sh\</summary>
+
+- Debugging is detective work with worse lighting.
+- Too many browser tabs are a lifestyle.
+- Sometimes the semicolon is the villain.
+- Still waiting for the day my code works on the first try.
+
+\</details>
+
+\<details> \<summary>./connect.sh\</summary>
+
+- [GitHub](https://github.com/suhani-vyas)
+- [LinkedIn](https://www.linkedin.com/in/suhani-vyas/)
+
+\</details>
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06B6D4&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,50:075985,100:06B6D4\&height=100\&section=footer)" width="100%" />
+\</p>
+
+\<p align="center">
+&#x20; \<code>END OF TRANSMISSION // HAVE A NICE DAY\_\</code>
+\</p>
